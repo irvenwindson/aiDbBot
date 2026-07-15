@@ -1,0 +1,17 @@
+{
+  "name": "chatbot-mssql-openai",
+  "version": "1.0.0",
+  "description": "Node.js web chatbot that converts natural language into SQL and queries MSSQL via OpenAI",
+  "main": "src/server.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.5",
+    "express": "^4.21.2",
+    "mssql": "^10.0.0",
+    "openai": "^4.45.0"
+  }
+}
