@@ -1,0 +1,93 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="TKTtrDB8Ovof4RDWXeVT">
+    <mxGraphModel grid="1" page="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="zQP3K-aGBl2uQR_6tQYA-1" parent="1" style="shape=cylinder3;whiteSpace=wrap;html=1;boundedLbl=1;backgroundOutline=1;size=15;" value="Application Database" vertex="1">
+          <mxGeometry height="80" width="90" x="190" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="zQP3K-aGBl2uQR_6tQYA-2" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Web Application Server" vertex="1">
+          <mxGeometry height="60" width="120" x="90" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="zQP3K-aGBl2uQR_6tQYA-3" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="API Application Server" vertex="1">
+          <mxGeometry height="60" width="120" x="250" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="zQP3K-aGBl2uQR_6tQYA-4" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="User Browser" vertex="1">
+          <mxGeometry height="40" width="290" x="90" y="320" as="geometry" />
+        </mxCell>
+        <mxCell id="zQP3K-aGBl2uQR_6tQYA-8" edge="1" parent="1" source="zQP3K-aGBl2uQR_6tQYA-2" style="endArrow=classic;html=1;rounded=0;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;curved=1;" target="zQP3K-aGBl2uQR_6tQYA-12" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="50" y="240" />
+              <mxPoint x="40" y="310" />
+              <mxPoint x="50" y="370" />
+            </Array>
+            <mxPoint x="330" y="290" as="sourcePoint" />
+            <mxPoint x="90" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zQP3K-aGBl2uQR_6tQYA-10" edge="1" parent="1" source="zQP3K-aGBl2uQR_6tQYA-1" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="330" y="290" as="sourcePoint" />
+            <mxPoint x="310" y="170" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zQP3K-aGBl2uQR_6tQYA-11" edge="1" parent="1" source="zQP3K-aGBl2uQR_6tQYA-3" style="endArrow=classic;html=1;rounded=0;exitX=0.5;exitY=1;exitDx=0;exitDy=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;curved=1;" target="zQP3K-aGBl2uQR_6tQYA-12" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="200" y="290" />
+            </Array>
+            <mxPoint x="400" y="210" as="sourcePoint" />
+            <mxPoint x="380" y="410" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zQP3K-aGBl2uQR_6tQYA-12" parent="1" style="swimlane;whiteSpace=wrap;html=1;" value="Web Front End" vertex="1">
+          <mxGeometry height="110" width="290" x="90" y="380" as="geometry" />
+        </mxCell>
+        <mxCell id="zQP3K-aGBl2uQR_6tQYA-14" parent="zQP3K-aGBl2uQR_6tQYA-12" style="rounded=0;whiteSpace=wrap;html=1;" value="AI Chatbot Frame" vertex="1">
+          <mxGeometry height="60" width="120" x="150" y="40" as="geometry" />
+        </mxCell>
+        <mxCell id="zQP3K-aGBl2uQR_6tQYA-13" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="AI Chatbot Agent Server" vertex="1">
+          <mxGeometry height="60" width="120" x="430" y="170" as="geometry" />
+        </mxCell>
+        <mxCell id="zQP3K-aGBl2uQR_6tQYA-15" edge="1" parent="1" source="zQP3K-aGBl2uQR_6tQYA-14" style="endArrow=classic;startArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;curved=1;" target="zQP3K-aGBl2uQR_6tQYA-13" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="480" y="380" />
+            </Array>
+            <mxPoint x="390" y="430" as="sourcePoint" />
+            <mxPoint x="440" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zQP3K-aGBl2uQR_6tQYA-16" parent="1" style="rounded=1;whiteSpace=wrap;html=1;" value="Cloud LLM" vertex="1">
+          <mxGeometry height="60" width="120" x="610" y="50" as="geometry" />
+        </mxCell>
+        <mxCell id="zQP3K-aGBl2uQR_6tQYA-17" edge="1" parent="1" source="zQP3K-aGBl2uQR_6tQYA-1" style="endArrow=classic;startArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="zQP3K-aGBl2uQR_6tQYA-13" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <mxPoint x="420" y="270" as="sourcePoint" />
+            <mxPoint x="470" y="220" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zQP3K-aGBl2uQR_6tQYA-18" edge="1" parent="1" source="zQP3K-aGBl2uQR_6tQYA-13" style="endArrow=classic;startArrow=classic;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0.5;entryY=1;entryDx=0;entryDy=0;curved=1;" target="zQP3K-aGBl2uQR_6tQYA-16" value="">
+          <mxGeometry height="50" relative="1" width="50" as="geometry">
+            <Array as="points">
+              <mxPoint x="630" y="180" />
+            </Array>
+            <mxPoint x="610" y="240" as="sourcePoint" />
+            <mxPoint x="660" y="190" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="zQP3K-aGBl2uQR_6tQYA-20" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.document2;whiteSpace=wrap;size=0.25;" value="DBSchema.md" vertex="1">
+          <mxGeometry height="40" width="100" x="560" y="210" as="geometry" />
+        </mxCell>
+        <mxCell id="zQP3K-aGBl2uQR_6tQYA-21" parent="1" style="strokeWidth=2;html=1;shape=mxgraph.flowchart.document2;whiteSpace=wrap;size=0.25;" value="AppFunctions.md" vertex="1">
+          <mxGeometry height="40" width="100" x="560" y="260" as="geometry" />
+        </mxCell>
+        <mxCell id="zQP3K-aGBl2uQR_6tQYA-22" parent="1" style="text;html=1;whiteSpace=wrap;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;rounded=0;" value="1. DBSchema.md is created for AI Chatbot Agent for consumption, including financial data source.&lt;div&gt;2. AppFunctions.md is created for AI Chatbot Agent for consumption, including financial calculations.&lt;br&gt;&lt;div&gt;3. User enters questions/tasks in natural language in AI Chatbot Frame in the Application Web Page in their browser.&lt;div&gt;4. AI Chatbot Agent Server receives the question/task, calls Cloud LLM to convert the question/task from user to TASKS.md.&lt;/div&gt;&lt;div&gt;5. AI Chatbot Agent Server uses the TASKS.md and DBSchema.md to generate SQLQuery.&lt;/div&gt;&lt;/div&gt;&lt;/div&gt;&lt;div&gt;6. AI Chatbot Agent Server uses the SQL Query result and AppFunctions.md to generate outcome for the user entered question/task.&lt;/div&gt;&lt;div&gt;7. AI Chatbot Agent Server returns the outcome in natural language to user on the AI Chatbot Frame in the browser.&lt;/div&gt;" vertex="1">
+          <mxGeometry height="270" width="310" x="470" y="400" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
