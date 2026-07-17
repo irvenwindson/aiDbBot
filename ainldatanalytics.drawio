@@ -1,0 +1,73 @@
+<mxfile host="Electron">
+  <diagram name="Page-1" id="SLVn6_V3uP2nFBiMiUC7">
+    <mxGraphModel dx="774" dy="1616" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="ytuK3_K56evzvsZ-WjiP-1" parent="1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.containers.browserWindow;rSize=0;strokeColor=#666666;strokeColor2=#008cff;strokeColor3=#c4c4c4;mainText=,;recursiveResize=0;fontSize=16;" value="" vertex="1">
+          <mxGeometry height="480" width="660" x="40" y="-20" as="geometry" />
+        </mxCell>
+        <mxCell id="ytuK3_K56evzvsZ-WjiP-2" parent="ytuK3_K56evzvsZ-WjiP-1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.containers.anchor;fontSize=17;fontColor=#666666;align=left;whiteSpace=wrap;" value="AI NL" vertex="1">
+          <mxGeometry height="26" width="110" x="60" y="12" as="geometry" />
+        </mxCell>
+        <mxCell id="ytuK3_K56evzvsZ-WjiP-3" parent="ytuK3_K56evzvsZ-WjiP-1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.containers.anchor;rSize=0;fontSize=17;fontColor=#666666;align=left;" value="https://ainldatanalytics.wfc.com" vertex="1">
+          <mxGeometry height="26" width="250" x="130" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="ytuK3_K56evzvsZ-WjiP-8" parent="ytuK3_K56evzvsZ-WjiP-1" style="fillColor=none;strokeColor=none;html=1;fontSize=12;fontStyle=0;align=left;fontColor=#596780;fontStyle=1;fontSize=11" value="Pick data" vertex="1">
+          <mxGeometry height="30" width="240" x="30" y="120" as="geometry" />
+        </mxCell>
+        <mxCell id="ytuK3_K56evzvsZ-WjiP-9" parent="ytuK3_K56evzvsZ-WjiP-1" style="rounded=1;arcSize=9;align=right;spacingLeft=5;strokeColor=#4C9AFF;html=1;strokeWidth=2;fontSize=12" value="Forward" vertex="1">
+          <mxGeometry height="33" width="570" x="30" y="155" as="geometry" />
+        </mxCell>
+        <mxCell id="ytuK3_K56evzvsZ-WjiP-11" parent="ytuK3_K56evzvsZ-WjiP-1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillWeight=4;hachureGap=8;hachureAngle=45;fillColor=#1ba1e2;sketch=1;" value="Ticker Price" vertex="1">
+          <mxGeometry height="20" width="80" x="40" y="161.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ytuK3_K56evzvsZ-WjiP-10" parent="ytuK3_K56evzvsZ-WjiP-1" style="html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;shadow=0;dashed=0;strokeWidth=2;shape=mxgraph.ios7.misc.remove;fillColor=#0080f0;strokeColor=#ffffff;sketch=0;" value="" vertex="1">
+          <mxGeometry height="20" width="30" x="120" y="161.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ytuK3_K56evzvsZ-WjiP-12" parent="ytuK3_K56evzvsZ-WjiP-1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillWeight=4;hachureGap=8;hachureAngle=45;fillColor=#1ba1e2;sketch=1;" value="Bid Size" vertex="1">
+          <mxGeometry height="20" width="80" x="160" y="161.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ytuK3_K56evzvsZ-WjiP-13" parent="ytuK3_K56evzvsZ-WjiP-1" style="html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;shadow=0;dashed=0;strokeWidth=2;shape=mxgraph.ios7.misc.remove;fillColor=#0080f0;strokeColor=#ffffff;sketch=0;" value="" vertex="1">
+          <mxGeometry height="20" width="30" x="240" y="161.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ytuK3_K56evzvsZ-WjiP-14" parent="ytuK3_K56evzvsZ-WjiP-1" style="fillColor=none;strokeColor=none;html=1;fontSize=12;fontStyle=0;align=left;fontColor=#596780;fontStyle=1;fontSize=11" value="Pick Calculation" vertex="1">
+          <mxGeometry height="30" width="240" x="30" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="ytuK3_K56evzvsZ-WjiP-15" parent="ytuK3_K56evzvsZ-WjiP-1" style="rounded=1;arcSize=9;align=right;spacingLeft=5;strokeColor=#4C9AFF;html=1;strokeWidth=2;fontSize=12" value="NPV" vertex="1">
+          <mxGeometry height="33" width="570" x="30" y="235" as="geometry" />
+        </mxCell>
+        <mxCell id="ytuK3_K56evzvsZ-WjiP-16" parent="ytuK3_K56evzvsZ-WjiP-1" style="rounded=1;whiteSpace=wrap;html=1;strokeWidth=2;fillWeight=4;hachureGap=8;hachureAngle=45;fillColor=#1ba1e2;sketch=1;" value="Norminal" vertex="1">
+          <mxGeometry height="20" width="80" x="40" y="241.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ytuK3_K56evzvsZ-WjiP-17" parent="ytuK3_K56evzvsZ-WjiP-1" style="html=1;verticalLabelPosition=bottom;labelBackgroundColor=#ffffff;verticalAlign=top;shadow=0;dashed=0;strokeWidth=2;shape=mxgraph.ios7.misc.remove;fillColor=#0080f0;strokeColor=#ffffff;sketch=0;" value="" vertex="1">
+          <mxGeometry height="20" width="30" x="120" y="241.5" as="geometry" />
+        </mxCell>
+        <mxCell id="ytuK3_K56evzvsZ-WjiP-20" parent="ytuK3_K56evzvsZ-WjiP-1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.buttons.button;strokeColor=#666666;fontColor=#ffffff;mainText=;buttonStyle=round;fontSize=17;fontStyle=1;fillColor=#008cff;whiteSpace=wrap;" value="Preview" vertex="1">
+          <mxGeometry height="30" width="90" x="30" y="428" as="geometry" />
+        </mxCell>
+        <mxCell id="ytuK3_K56evzvsZ-WjiP-21" parent="ytuK3_K56evzvsZ-WjiP-1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.buttons.button;strokeColor=#666666;fontColor=#ffffff;mainText=;buttonStyle=round;fontSize=17;fontStyle=1;fillColor=#008cff;whiteSpace=wrap;" value="Save" vertex="1">
+          <mxGeometry height="30" width="90" x="150" y="428" as="geometry" />
+        </mxCell>
+        <mxCell id="ytuK3_K56evzvsZ-WjiP-23" parent="ytuK3_K56evzvsZ-WjiP-1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.buttons.button;strokeColor=#666666;fontColor=#ffffff;mainText=;buttonStyle=round;fontSize=17;fontStyle=1;fillColor=#008cff;whiteSpace=wrap;" value="Reset" vertex="1">
+          <mxGeometry height="30" width="90" x="510" y="428" as="geometry" />
+        </mxCell>
+        <mxCell id="ytuK3_K56evzvsZ-WjiP-24" parent="ytuK3_K56evzvsZ-WjiP-1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.buttons.button;strokeColor=#666666;fontColor=#ffffff;mainText=;buttonStyle=round;fontSize=17;fontStyle=1;fillColor=#008cff;whiteSpace=wrap;" value="Schedule" vertex="1">
+          <mxGeometry height="30" width="90" x="270" y="428" as="geometry" />
+        </mxCell>
+        <mxCell id="ytuK3_K56evzvsZ-WjiP-25" parent="ytuK3_K56evzvsZ-WjiP-1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.buttons.button;strokeColor=#666666;fontColor=#ffffff;mainText=;buttonStyle=round;fontSize=17;fontStyle=1;fillColor=#008cff;whiteSpace=wrap;" value="Share" vertex="1">
+          <mxGeometry height="30" width="90" x="390" y="428" as="geometry" />
+        </mxCell>
+        <mxCell id="ytuK3_K56evzvsZ-WjiP-26" parent="ytuK3_K56evzvsZ-WjiP-1" style="html=1;shadow=0;dashed=0;shape=mxgraph.bootstrap.rrect;rSize=5;strokeColor=#999999;strokeWidth=1;fillColor=#FFFFFF;fontColor=#6C767D;whiteSpace=wrap;align=left;verticalAlign=middle;spacingLeft=10;fontSize=14;spacing=10;" value="Calculate average bid price for the last trading hour of last working in a month for the past 12 months. Draw a line chart by months." vertex="1">
+          <mxGeometry height="100" width="450" x="30" y="306" as="geometry" />
+        </mxCell>
+        <mxCell id="ytuK3_K56evzvsZ-WjiP-28" parent="ytuK3_K56evzvsZ-WjiP-1" style="strokeWidth=1;shadow=0;dashed=0;align=center;html=1;shape=mxgraph.mockup.buttons.button;strokeColor=#666666;fontColor=#ffffff;mainText=;buttonStyle=round;fontSize=17;fontStyle=1;fillColor=#008cff;whiteSpace=wrap;" value="Help me pick data and calculation" vertex="1">
+          <mxGeometry height="100" width="110" x="500" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="ytuK3_K56evzvsZ-WjiP-29" parent="ytuK3_K56evzvsZ-WjiP-1" style="fillColor=none;strokeColor=none;html=1;fontSize=12;fontStyle=0;align=left;fontColor=#596780;fontStyle=1;fontSize=11" value="Your data analytics" vertex="1">
+          <mxGeometry height="30" width="240" x="30" y="276" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
